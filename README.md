@@ -1,5 +1,8 @@
 <div align="center">
 
+<img width="1344" height="756" alt="c24fbc33-7f83-4508-a42c-47d67e161ffa" src="https://github.com/user-attachments/assets/6f18b7e0-afc3-4505-baef-c1e4f87396a2" />
+   
+
 # Dice-Roller
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
